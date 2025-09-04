@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Space+Grotesk:wght@400;500;700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>MyKitchenAI - Learning Hub</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #17cf17;
+        --secondary-color: #e6ffe6;
+        --background-color: #f0fff0;
+        --text-primary: #1a1a1a;
+        --text-secondary: #4d4d4d;
+        --accent-color: #80ff80;
+      }
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+    </style>
+</head>
+<body>
+<div class="relative flex size-full min-h-screen flex-col bg-[var(--background-color)] group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 px-10 py-4 shadow-sm">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-3 text-[var(--text-primary)]">
+<div class="w-8 h-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-2xl font-bold tracking-tighter">MyKitchenAI</h1>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-base font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors" href="#">Recipes</a>
+<a class="text-base font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors" href="#">Meal Plans</a>
+<a class="text-base font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors" href="#">Grocery Lists</a>
+<a class="text-base font-bold text-[var(--primary-color)]" href="#">Learning Hub</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative flex items-center">
+<div class="absolute left-3 text-[var(--text-secondary)]">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="form-input w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg bg-white border border-gray-200 h-10 placeholder:text-gray-400 pl-10 pr-4 text-base font-normal text-[var(--text-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] transition duration-200 ease-in-out" placeholder="Search anything..." value=""/>
+</label>
+<button class="flex items-center justify-center rounded-full size-10 bg-white border border-gray-200 text-[var(--text-secondary)] hover:bg-[var(--secondary-color)] hover:text-[var(--primary-color)] transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"></path>
+</svg>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDOQknCeXsg4HZlixbkcB42krFu8S2pU1V5VeGYolpH371p2wcUC6SGbTJnQYb1KN3qrALaydinRovhQ3dJ2o_gSxE8hpD22vaIvYf7gmWP-SJ5wQwV_Sd2B0sNgZBG0BZxv5gGt4sOQqqrDRz40POUdHvP4t0-irDr2SlGuCeP-mojqjAFD-Z8WXe0WKyHQlWVXE8eSADZx4SFmk20uatPpFTd9jrEfpDq2Zjdptfr-Tkdb1GqNKq76cj96YbzzsZvtCWrABJzTQ");'></div>
+</div>
+</header>
+<main class="flex-1 px-10 py-12 lg:px-24">
+<div class="max-w-7xl mx-auto">
+<div class="mb-12 text-center">
+<h2 class="text-4xl font-bold text-[var(--text-primary)] mb-2">Learning Hub</h2>
+<p class="text-lg text-[var(--text-secondary)]">Explore a variety of resources to enhance your culinary skills, from basic techniques to advanced methods.</p>
+</div>
+<div class="space-y-16">
+<section>
+<h3 class="text-3xl font-semibold text-[var(--text-primary)] mb-6">Cooking Techniques</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBY8VRuEFPKAyC0jqyWXRtEPSqYtzgRRhsfdLWDmnnbzeWOOBI7llMsRYz28Ahm00K6MOKAVxlWh10a7RlBYATnAlDEo_J94WlhnYdUf8yrg-B-kDX_FJvzw_HjRCpw65FJhKBtP_VXZ-tJzIzb6XDULaK3Bz-ukgkkClFoJK6pT0qRWljc38DNKrNoNEr4voScmj5O29oWxlCt4XqDR-MSDhRjnIp7aDkz3B-LbSGRyPXDxnjy8gjpxhm3JexDZbsEQnrJ0Jdv8g");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Knife Skills Mastery</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Learn essential knife skills for efficient food preparation.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpfDhBUFqE4CBArThWlfaJ11pMT25mAGpidgQKmnbEQS6KPPAnIhKttno1hSqJG3kE8UQNF56Nr-ioig7No9dn7H-u-Uz8eNya749JWXW50Fz8s-74bfpQ4arON6dR4slfTp5_IiRmtm-7v1wo9utYrXs9fOpymDxmsZr-2k3CBUijiiTdS0fwL4xIfUmq65zeml7xafkeG3Hjwg34jr3KnNYKJoNbqvYlKV4CCd1MyWxaSlm4jE4X1J1OtxaEn6a3Tooh_t5SzQ");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Baking Fundamentals</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Master the basics of baking, from mixing to oven control.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAknciTflF5vXjnM0OVcDurzTpRJeFLnjhHwip37eMUNFDct857XKZL97zoSjHzC6Of37BiQXE9vapdrh3qIt3g4MzXLaKfHccuw2kjEmkEpkvZg0myyS3aTA6Iowue3rB8w1F5mpGANCC7QtQZbSrzDlUuIOtGOlCrW4Dt5v16skKnG4BuMHbmRan2HlR1LPW9wnCr9tVLIPixALLw9FiBMIu3amyJdyQYcp8t4gIqhJuuWDyUAD84VtENkm4N-LXh9ddpJboDLA");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Grilling Techniques</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Explore grilling techniques for perfect outdoor cooking.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3daH90FIKTkbwPATH7OgRbCXQIUcZ9cKDSYacITPMlzcEk9s_eYQVsryPzTfEtxWALFy5rQjwoVx0pALvwSVzsnr70dM24do1xWuwk3FVwwzXvDbLBEWktjh2wGlKitIG8SIeBMVUEfKCehgyzPMBJEHTMzBOwRVgHV-3e2Tc3uP57LmPfBtbq4QB-Lpn7rl614rA9vPfxR6yrbgpM5w2EPFULO0bmR2LAeogBXmPOIDNS7YUfz35ATMk4BAwXl3BJLX0iepzVw");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Sauce Making 101</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Discover the art of creating delicious sauces from scratch.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h3 class="text-3xl font-semibold text-[var(--text-primary)] mb-6">Ingredient Substitution Guides</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBjbhShm7b8txNLvfDne1MkH-igCMHEgjvnsLevV5i-Hgm8UnyAAPnuD837bTSTdMuu-WPeX-G5xAlM8WO86yYD8_W4QPIlw9REpMNba3im9NEc6SGua6g1x2KdJqK9vNLMpM-y5oNM2NWSAQ_uiPPM_LDeYp1ovtLJUu1uTE1j4vMY-G-MZIJyK9lkR-6ILZXS5DIuI90WHoDV61lYJOFJWlkzEGRW47F6fjfGChKEPyh1ppFvuPoh9bYwo8t4FwCPaSEqXbK30A");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Dairy Substitutes</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Find alternatives for dairy products in your recipes.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCczh7mZzyAc8kT1ZdwpQIWJPnQ0vLn3o5gpfUYzuBH_nO_5wkKT_sOudxDMnB9k-ZCqc12ueN4iKOeVuJdzY36_xkGf6DzEmrCk8VN_MlsvmknJS85BheXAT3lHEqWuMv0juxDsGuMDEKAwkJjJWRjIWOYt20qS4-EvdjUf6raBkYRlmRCEG2cNclFtN0RfBIZeZ4LYR2eGZ0bosgxNhfNcbwg8z2XqyF-cdAkAO1D2Aqc5ovxAHlYUJp2XKVlQYv3dcTet3Yp1A");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Gluten-Free Alternatives</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Explore gluten-free options for baking and cooking.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAn5OTuS07BC1LIomnRTycRTQ0oTzcyhJSlqoeFCYYqWjGaEHxJnEQuip7WMxl3RjbZut9ln6-YHarGQEpWadNDlzDCNTXkUzWFzsADu0JEqHmxQyG4ZWsvWfhWfJDtyNjxqquC7LL7kbroah7CA25uRR6n3i0_ElbVoLMZsMEMvnyW3obyLsdkL_HAm6ClKFqZfbVuT7NsQWnJ79Ub-Lrfa85CEy1Dc--Kv5JWl9647liobkeN9UF1xzdGLJtmQeRKUi-HjwMPpg");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Sugar Substitutes</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Discover healthier sugar substitutes for your sweet treats.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCHqPtFqxx3HciXHgOoLNwy4FZ_a6u61wV9Sie5dwbX1vYJc9Z4CzlTdzItu4dR45aUyn-qaAUW6in20VIcfIAQZUv3HaQUFHWWKatv6rHqONIITBxKqIRlsceVF4qEI7PoX76wOCLFoVo0pio0QkAcbs2QdFcFL7ocmqUv0Dt3SupSOzew4A2uZqemLUxcDDW0sJjnrwzAIlyQKHX_b-1kaDQZpSKJgEhSzoX2qSPhYNZy9_0tMSJifk5wWL7d2Kibb42cn9LFA");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Meat Substitutes</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Learn about plant-based meat substitutes for vegetarian dishes.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h3 class="text-3xl font-semibold text-[var(--text-primary)] mb-6">Personalized Learning Paths</h3>
+<div class="border-b border-gray-300 mb-8">
+<nav aria-label="Tabs" class="-mb-px flex space-x-8">
+<a class="border-[var(--primary-color)] text-[var(--primary-color)] whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base" href="#"> Beginner </a>
+<a class="border-transparent text-[var(--text-secondary)] hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base" href="#"> Intermediate </a>
+<a class="border-transparent text-[var(--text-secondary)] hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base" href="#"> Professional </a>
+</nav>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQm6pGIZ4WFxjRb7i9TraoWGWT89_b_yEfwrN2RxpXLtPHrVavNZAbNFpZcp35rLFMDsHSsHEny7ID8DHfYbMuuQpsP2jvVjeKRIUGd4VQmUYfjLSowzZqxRN2HFqbgUyzuwNN8eKEu7brK2jjvoMoNZOlbN_5Zwd2K52RyHUl4lUCDkF6d4QFT8mFRRA72B1qyteX2CjGtzl8BKlA0-t3sDomZkC6Y3OMdJ9sVE15wYjLz0WO1cz9gJV8LHh6f36CX2HfnKufFw");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Basic Cooking Skills</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Learn fundamental cooking skills for beginners.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD8TXW98sxRDC2BHj5CoYGF7FryUVTMAkxEyEOazBx_lMqw-2sQhyRlwVnOo3HxHkIKaHS13U34n-1MN3LW4FweX4qlJoJS4OJ5Dpcsfz-tI5qZVf4BbAN3DKWTD0DmfbrwOxmtr7AVYBg3OadeyqDMvrAshhaGzXlt6zZxrlNqfFNxjyludXp1W9TGwqNpFtRSNtPnjezR4GVBYaWx4HPjyBRFqIpNBqIO-ntdIo6WGHix0mYp69rFwdwQR7KjAMMs9SWJRX0hxA");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Easy Recipes</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Explore simple and delicious recipes perfect for beginners.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden bg-white shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full aspect-square bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-UjSDZdgY8E7SnYHMgGqhk3KRCB7W5upR5Dc8qqWJFbQU9RlJsMPcFXnJUDjOPFGZfI6wP8cLiD47r2uqI7oM_wFodTHUuQ8yfos0lHxEAFxtq37_wZgOjvSt9Maxctw80vc8o_Y0ZsBKYBFs9yjfgDUK74gOwb2_AbKvxdOCQ_YJJlf5Xf1CTLU0hT12DB9VQ0FlXQ4Eg97rvtol-ezQalzsyzcLYlR6VAYmo_vN6vQBnclQL9Zgi3KsNY2qGY1aanJ_Fj3fiw");'></div>
+<div class="p-5">
+<p class="text-lg font-bold text-[var(--text-primary)]">Kitchen Safety</p>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Understand essential kitchen safety practices.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,246 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Space+Grotesk:wght@400;500;700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>MyKitchenAI - Authentic Chicken Curry Recipe</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #17cf17;
+            --secondary-color: #e6ffe6;
+            --background-color: #f0fff0;
+            --text-primary: #1a1a1a;
+            --text-secondary: #4d4d4d;
+            --accent-color: #80ff80;
+        }
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+<div class="relative flex size-full min-h-screen flex-col bg-[var(--background-color)] group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 px-10 py-4 bg-white shadow-sm">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-3 text-[var(--text-primary)]">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-2xl font-bold">MyKitchenAI</h1>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-base font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">Recipes</a>
+<a class="text-base font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">Classes</a>
+<a class="text-base font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">Community</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative flex-grow max-w-sm">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 text-[var(--text-secondary)]">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent transition-all duration-200 bg-gray-50" placeholder="Search Recipes" type="search"/>
+</label>
+<button class="flex items-center justify-center size-10 rounded-full bg-gray-100 text-[var(--text-secondary)] hover:bg-[var(--secondary-color)] hover:text-[var(--primary-color)] transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M184,32H72A16,16,0,0,0,56,48V224a8,8,0,0,0,12.24,6.78L128,193.43l59.77,37.35A8,8,0,0,0,200,224V48A16,16,0,0,0,184,32Zm0,177.57-51.77-32.35a8,8,0,0,0-8.48,0L72,209.57V48H184Z"></path>
+</svg>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZij_kMwj2bA8csXa4uDMDq8GkVf_tugY6NbhjspL1T58sZfZslg88I7MB-WJBEMMquDm7-xgpsTrOn7s2CPSGe9d_jGBGih2DrSghW9uLPoROAtbYf4_7ihjpmODTRfMlJMJndoZYlRF1ZyR_YDMPjWRBk4TqmzfM1RPVllsWjr-JSggM7_Y3SXR2znCd1FV_MeDX1dmx_OloF7t9yCveBDUAVhpKxIYLTgx2ojm7yqNGslPNHpXvtc0kfMX66PWrEWp2diHAHQ");'></div>
+</div>
+</header>
+<main class="container mx-auto px-4 py-10 max-w-4xl">
+<div class="bg-white shadow-lg rounded-2xl overflow-hidden">
+<div class="relative">
+<img alt="Authentic Chicken Curry" class="w-full h-96 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHsaw2-iPrqu5QGu1QluXmZQ0x2Q78faRbiMRLxXdPWM2Bz1moQoAROYcAS9hP_9o8Ablph0axA26-8ezzU4XFeblfeoxGySE83eQnqcCaNVkI-7M6o9pRqkrIAGDiX9x0KOIyAns1KeGlx7wEoh3EYc4-C2RZfTQQePwxeOJAJHMbZgD2VOAqe11Lzni9HLr4SSR1P89begn5gPRv0Ecjb2XQ3ORwE6fu9Xi7KEVjus909ISEUnBPl0vXIoa39oXP0y0lpWBJVw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h2 class="text-white text-4xl font-bold leading-tight">Authentic Chicken Curry</h2>
+</div>
+</div>
+<div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="md:col-span-1">
+<h3 class="text-2xl font-bold mb-4 text-[var(--text-primary)] border-b-2 border-[var(--primary-color)] pb-2">Details</h3>
+<div class="space-y-4 text-[var(--text-secondary)]">
+<div class="flex items-center gap-2">
+<svg class="h-5 w-5 text-[var(--primary-color)]" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.414-1.414L11 9.586V6z" fill-rule="evenodd"></path>
+</svg>
+<span><strong>Time:</strong> 60 minutes</span>
+</div>
+<div class="flex items-center gap-2">
+<svg class="h-5 w-5 text-[var(--primary-color)]" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v1h-2V4H7v1H5V4zM5 7h10v9a2 2 0 01-2 2H7a2 2 0 01-2-2V7zm2 2v1h6V9H7zm0 3v1h6v-1H7z"></path>
+</svg>
+<span><strong>Difficulty:</strong> Medium</span>
+</div>
+<div class="flex items-center gap-2">
+<svg class="h-5 w-5 text-[var(--primary-color)]" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" fill-rule="evenodd"></path>
+</svg>
+<span><strong>Servings:</strong> 4 people</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold mt-8 mb-4 text-[var(--text-primary)] border-b-2 border-[var(--primary-color)] pb-2">Ingredients</h3>
+<ul class="space-y-3 text-[var(--text-secondary)]">
+<li><strong>Chicken:</strong> 1 kg</li>
+<li><strong>Onions:</strong> 2 medium, finely chopped</li>
+<li><strong>Tomatoes:</strong> 3 medium, pureed</li>
+<li><strong>Ginger:</strong> 1 inch, grated</li>
+<li><strong>Garlic:</strong> 4 cloves, minced</li>
+<li><strong>Spices:</strong> Turmeric, chili powder, coriander, garam masala</li>
+<li><strong>Oil:</strong> 2 tbsp</li>
+<li><strong>Cilantro:</strong> For garnish</li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h3 class="text-2xl font-bold mb-4 text-[var(--text-primary)] border-b-2 border-[var(--primary-color)] pb-2">Instructions</h3>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">1</div>
+<p class="text-[var(--text-secondary)]">Heat oil in a pan. Add onions and saute until golden brown (approx. 5 minutes).</p>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">2</div>
+<p class="text-[var(--text-secondary)]">Add ginger and garlic. Saute for another minute until fragrant.</p>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">3</div>
+<p class="text-[var(--text-secondary)]">Add tomato puree and cook for about 10 minutes, until the oil starts to separate from the masala.</p>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">4</div>
+<p class="text-[var(--text-secondary)]">Add all the spices (turmeric, chili powder, coriander powder, garam masala) and mix well for 2 minutes.</p>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">5</div>
+<p class="text-[var(--text-secondary)]">Add the chicken pieces and cook for 15 minutes, stirring occasionally, until the chicken is browned on all sides.</p>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">6</div>
+<p class="text-[var(--text-secondary)]">Add a cup of water, bring to a boil, then reduce the heat and let it simmer for 20 minutes until the chicken is tender and the gravy has thickened.</p>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex-shrink-0 size-8 bg-[var(--primary-color)] text-white rounded-full flex items-center justify-center font-bold">7</div>
+<p class="text-[var(--text-secondary)]">Garnish with fresh cilantro and serve hot with rice or naan bread.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 p-8 border-t">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<h3 class="text-2xl font-bold mb-4 text-[var(--text-primary)] border-b-2 border-[var(--primary-color)] pb-2">Nutritional Information</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-[var(--text-secondary)]">
+<p>Calories:</p><p class="font-medium text-[var(--text-primary)]">350 kcal</p>
+<p>Protein:</p><p class="font-medium text-[var(--text-primary)]">30g</p>
+<p>Fat:</p><p class="font-medium text-[var(--text-primary)]">20g</p>
+<p>Carbohydrates:</p><p class="font-medium text-[var(--text-primary)]">10g</p>
+</div>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-4 text-[var(--text-primary)] border-b-2 border-[var(--primary-color)] pb-2">Variations &amp; Substitutions</h3>
+<p class="text-[var(--text-secondary)]">
+                                    For a milder version, reduce the chili powder. Add coconut milk for a creamier texture. For a vegetarian option, substitute chicken with paneer or chickpeas.
+                                </p>
+</div>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold mb-4 text-[var(--text-primary)] border-b-2 border-[var(--primary-color)] pb-2">Reviews &amp; Ratings</h3>
+<div class="flex flex-col md:flex-row items-start md:items-center gap-8 mb-8">
+<div class="text-center">
+<p class="text-6xl font-bold text-[var(--primary-color)]">4.5</p>
+<div class="flex justify-center text-yellow-400">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-6 h-6 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="text-[var(--text-secondary)] mt-1">Based on 120 reviews</p>
+</div>
+<div class="flex-grow w-full">
+<div class="flex items-center gap-2 text-sm">
+<span>5</span>
+<div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width: 40%"></div></div>
+<span class="text-[var(--text-secondary)]">40%</span>
+</div>
+<div class="flex items-center gap-2 text-sm">
+<span>4</span>
+<div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width: 30%"></div></div>
+<span class="text-[var(--text-secondary)]">30%</span>
+</div>
+<div class="flex items-center gap-2 text-sm">
+<span>3</span>
+<div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width: 15%"></div></div>
+<span class="text-[var(--text-secondary)]">15%</span>
+</div>
+<div class="flex items-center gap-2 text-sm">
+<span>2</span>
+<div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width: 10%"></div></div>
+<span class="text-[var(--text-secondary)]">10%</span>
+</div>
+<div class="flex items-center gap-2 text-sm">
+<span>1</span>
+<div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width: 5%"></div></div>
+<span class="text-[var(--text-secondary)]">5%</span>
+</div>
+</div>
+</div>
+<div class="space-y-8">
+<div class="flex gap-4">
+<img alt="Sophia's avatar" class="size-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAygpgMsLC3KiOl0iYc7xW2eNAINJQ54nzEbTLcfHmOwH1nU33CzO3dei2_LyIQilGHe5hI9fuTPHEyM785h7kWTfyB3E4IjXQt5L69NlKVIjLSl972VImlR-zi8vvYMcPEUPAN_X4NtF6wgmLqQ5deZn24ICkGR81XtWSYybjdQvdW-KUahGAEdCMDTwBJ176ZkOCePCkXtOH1dpRn1zQAp0rjqyjf47pzS4m7Es2PJUytpGVuyoaI191aWwur9bHIfloI-xIwoQ"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<p class="font-bold text-[var(--text-primary)]">Sophia</p>
+<p class="text-sm text-[var(--text-secondary)]">1 month ago</p>
+</div>
+<div class="flex text-yellow-400 my-1">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="text-[var(--text-secondary)]">Absolutely delicious! The spices were perfectly balanced, and the chicken was tender. Will definitely make this again.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<img alt="Liam's avatar" class="size-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0lGrdw_52y4r9cuS69zFDp23hWerbpMskguZwBj8Lsr8CkEI_wj7-gNvKMCYf0-6kGj9CEz7KlU6-BqumYjbp74F4lZnCTi5UFhAbHkTuJDdAvOTTFNWdHdXXVt9oaO5i8OI-wnBfChc_D37hQlZKc5aPCpLgAWswv1XYImR10JgIfh6aKXfqN1v9RYLcNIt0IVAlEPbMf9P97jPRoEa3sx8rlSH_i1apuZGbrwvTAOwWghK6myJYlNhFHvAMVE6N_WgMC03TVA"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<p class="font-bold text-[var(--text-primary)]">Liam</p>
+<p class="text-sm text-[var(--text-secondary)]">2 months ago</p>
+</div>
+<div class="flex text-yellow-400 my-1">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="text-[var(--text-secondary)]">Good recipe, but I found it a bit too spicy for my taste. I'll reduce the chili powder next time.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

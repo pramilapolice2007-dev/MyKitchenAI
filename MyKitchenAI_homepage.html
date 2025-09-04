@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MyKitchenAI - Recipe Search</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #17cf17;
+        --secondary-color: #0f7a0f;
+        --background-color: #1a1a1a;
+        --text-primary: #e0e0e0;
+        --text-secondary: #a0a0a0;
+        --accent-color: #28a745;
+      }
+      body {
+        font-family: "Space Grotesk", sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+      .recipe-card {
+        @apply bg-[#2d2d2d] rounded-xl shadow-lg overflow-hidden transition-transform duration-300 ease-in-out hover:transform hover:-translate-y-2;
+      }
+      .nav-item {
+        @apply text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors duration-200 px-3 py-2 rounded-md font-medium;
+      }
+      .filter-button {
+        @apply bg-gray-800 border border-gray-700 text-[var(--text-primary)] px-4 py-2 rounded-lg flex items-center gap-2 hover:bg-gray-700 transition-colors duration-200;
+      }
+      .icon-button {
+        @apply p-2 rounded-full hover:bg-gray-700 text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors duration-200;
+      }
+    </style>
+</head>
+<body class="bg-[var(--background-color)] text-[var(--text-primary)]">
+<div class="relative flex size-full min-h-screen flex-col group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<header class="bg-[#242424] shadow-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between whitespace-nowrap h-20">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-white" href="#">
+<svg class="size-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+<h1 class="text-2xl font-bold tracking-tight">
+                  MyKitchenAI
+                </h1>
+</a>
+<nav class="hidden md:flex items-center gap-4">
+<a class="nav-item" href="#">Home</a>
+<a class="nav-item" href="#">Recipes</a>
+<a class="nav-item" href="#">AI Assistant</a>
+<a class="nav-item" href="#">Community</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="icon-button md:hidden">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWLHbpYScTObWLi8Qs8jHeYL3zEJBvhWzfhIkwd38uYSYOWNs1Vai7A_CNejeULVAn_xnCCQEfu_G2SV7x1BJsZijmej4ERxf88Wq2pAt7HGGJHN7NHbeWlXYH_tjlnpB5kwdwSqXb4IZeAhAGzzSpZGrWBY_8C05KvXln7FKZqJe_xDyTWvYXlYLHPgqgjC4O7XKCrU-JUxxWOJTQHTXCRW5M1nq1yAFcu0Ll8CjSP9CoIce1oYh8OT7SwCGpEatlkInGa7glaA");'></div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col items-center text-center gap-4">
+<h2 class="text-4xl md:text-5xl font-bold text-white tracking-tighter">
+                Find Your Perfect Recipe
+              </h2>
+<p class="text-lg text-[var(--text-secondary)] max-w-2xl">
+                Explore a world of flavors with our advanced search and filtering.
+                From quick weeknight meals to elaborate feasts, your next culinary adventure awaits.
+              </p>
+<div class="w-full max-w-2xl mt-4">
+<label class="relative text-[var(--text-secondary)]">
+<span class="sr-only">Search for recipes</span>
+<div class="absolute inset-y-0 left-0 flex items-center pl-4">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="w-full h-14 pl-12 pr-4 rounded-full bg-[#2d2d2d] border border-gray-700 text-white placeholder:text-[var(--text-secondary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)]" placeholder="Search for recipes, ingredients, cuisines..." type="search"/>
+</label>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-4">
+<button class="filter-button">
+<span>Cuisine</span>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+</svg>
+</button>
+<button class="filter-button">
+<span>Dietary Preferences</span>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+</svg>
+</button>
+<button class="filter-button">
+<span>Cooking Difficulty</span>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+</svg>
+</button>
+<button class="filter-button">
+<span>Meal Type</span>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+</svg>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+<div class="recipe-card">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlO-1G30LwgfssyxGf6yLb-QRT4EcGBChNAGgqEhC7A1F8BEGwUbK4e8aanJ2x_0NcsNSBXinM1ZvbNdW2DcE7zAwxeyAYnwLNDH5TsZskE6a5eEMBzZSmkjQ1iI90RYZCv4HSXF2_Wd_i9fCciNcNT6r5sXjL3FisC7jc6eZn7AckaJsGN8seDGfaX7Mza9WynAl_QPvAJF7K3M5lx-NIL9zINGCzBnnXzdVEcEzCN55FZ2KiYDg2Dr7rb5kQLys7-wmJDKwJbA");'></div>
+<div class="p-4">
+<p class="text-lg font-bold text-white">
+                    Paneer Tikka Masala
+                  </p>
+<p class="text-sm text-[var(--text-secondary)]">North Indian</p>
+<p class="text-sm text-white mt-2">
+                    A creamy and flavorful classic, perfect for a hearty meal.
+                  </p>
+</div>
+</div>
+<div class="recipe-card">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFLenHKYuurpLbfWFauVfE9_itg-FIgZcg8fcqP-N3urio7B8Hs7NS_m4P_qmOJ0sgURZYbnYhI_CNobi35SXopnJp6iZrNO4FZwyqkmzwVm26QWRptPYl14S1qAfQVF2e3OlFrQhQYMlCFyaxlbADYVEvWrR-J9CBESitJskTWji2K_H_T2_RO36v80dCrH1cOX_ASs5q-a9knf9mIqTbnOeSXbtSLm74Y9V-88xkaHqHnRGScIIQkMiYq1DTGdiCzmPUelNRVw");'></div>
+<div class="p-4">
+<p class="text-lg font-bold text-white">Pasta Carbonara</p>
+<p class="text-sm text-[var(--text-secondary)]">Italian</p>
+<p class="text-sm text-white mt-2">
+                    A simple yet elegant Roman pasta dish with a rich, savory taste.
+                  </p>
+</div>
+</div>
+<div class="recipe-card">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC65DthLLe1xAZ14purH0m38eBflyHDFQ7RUgLC1UxofR06Ukzm6J518iclp_MylAG9XdI98NdAeu1C3pIT4muHB9tWZ8VaoW6KvXIbke8_-E0u_IsHKabd4eI15yDYCsTkn1EiPei_fTqvAbLU_lgKErE8ujH-V9V6sJ7miLsSybHJfbU9RdmyPz0G8BMdB2WEwZMrxxqgi4WbaeeXvfsCvOSovH_J6My5g2tCY7gydVb-23wB2-1gwPpyiblrXPthc1kQ9j2eFw");'></div>
+<div class="p-4">
+<p class="text-lg font-bold text-white">Vegan Lentil Soup</p>
+<p class="text-sm text-[var(--text-secondary)]">International</p>
+<p class="text-sm text-white mt-2">
+                    A comforting and nutritious soup, packed with plant-based protein.
+                  </p>
+</div>
+</div>
+<div class="recipe-card">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfooQHiv_JDNhPEith9OT0gyKL6ZlDKzy-DIJe_Isnrjzu7AdY2AoYiuhaMFVZCb5mWyC_qZtcmcYIuf79ZNAsd2eaE-98uFVBrNKbTcXAQtYoJfnCFVJKkfg5Qsklnwijn-xoVmI0DqXxkoQClTQ-_RnQj9nuzowgwo7G5PPnTFw4GBojVFjBsCtoRPd-vbbhXb5KMrmNzbkwiv4lGuS1mXVDNlWTOahIA_VlvKfBxMENss8VSMCo6jdN6w3y3pPH--wha_F7vg");'></div>
+<div class="p-4">
+<p class="text-lg font-bold text-white">Chicken Biryani</p>
+<p class="text-sm text-[var(--text-secondary)]">South Indian</p>
+<p class="text-sm text-white mt-2">
+                    An aromatic and flavorful rice dish with spiced chicken.
+                  </p>
+</div>
+</div>
+<div class="recipe-card">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9QZu3AhAuLFj54hqi2g3vpwZxspC3xSQBJnMddQvKhlZkMVpwMyozCa8P9sQWRQlRAM-cN0magcQrk50cLCeFimmO4oNhA9Pax5TtOHDpw0gk0p_OCDevCFde85N15WZBHTtpYhpgcSDdrPlwPMzqALJIi-nhx-e47MD1MFkAJD6328ecBM0TYqx3RDKSX3dv2kT0YmlA701MbCmVx9ZOautxR1LZUNg6AB71bw8QXvTnSQ3kB3MfW6MsOVNB51ZrcJqaMraafw");'></div>
+<div class="p-4">
+<p class="text-lg font-bold text-white">Sushi Rolls</p>
+<p class="text-sm text-[var(--text-secondary)]">Japanese</p>
+<p class="text-sm text-white mt-2">
+                    Fresh, vibrant, and fun to make, a staple of Japanese cuisine.
+                  </p>
+</div>
+</div>
+<div class="recipe-card">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAL-H0bJOCp_D7MAWdPo8VhxieCAL8XJYBYQUVMlsvuvYnhaCxU6qyc8d0V0vDtUG1ejursNRj90GWsl4fIgSgyiYXS3sB5i2-Wqdl3Jk_L8Q1Y3q_2d-DsUbuzmYQgnKnvkdB7ehS4mchYt4_Z_HGw58AVIZFDHUoLSpxnJHTezITyzZI2weJm5f2cIMKNEDFMJ1dcBNQBjToGOzuHPykDnsFmu8GQ3jLNl0JJGuAjuL6UlLr2mN4-SwDl43P2FnMKDmukS6St8A");'></div>
+<div class="p-4">
+<p class="text-lg font-bold text-white">Chocolate Lava Cake</p>
+<p class="text-sm text-[var(--text-secondary)]">International</p>
+<p class="text-sm text-white mt-2">
+                    An indulgent dessert with a gooey, molten chocolate center.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
